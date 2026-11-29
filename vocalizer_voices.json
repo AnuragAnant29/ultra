@@ -1,0 +1,130 @@
+{
+  "voices": [
+    {
+      "id": "enu_nathan",
+      "name": "Nathan",
+      "language": "English (United States)",
+      "language_code": "en-US",
+      "gender": "Male",
+      "size": "10.87 MB",
+      "zip_url": "https://github.com/AnuragAnant29/ultra/releases/download/vocalizer-voices/Nathan.zip"
+    },
+    {
+      "id": "enu_samantha",
+      "name": "Samantha",
+      "language": "English (United States)",
+      "language_code": "en-US",
+      "gender": "Female",
+      "size": "7.83 MB",
+      "zip_url": "https://github.com/AnuragAnant29/ultra/releases/download/vocalizer-voices/Samantha.zip"
+    },
+    {
+      "id": "eni_rishi",
+      "name": "Rishi",
+      "language": "English (India)",
+      "language_code": "en-IN",
+      "gender": "Male",
+      "size": "4.95 MB",
+      "zip_url": "https://github.com/AnuragAnant29/ultra/releases/download/vocalizer-voices/Rishi.zip"
+    },
+    {
+      "id": "hii_lekha",
+      "name": "Lekha",
+      "language": "Hindi (India)",
+      "language_code": "hi-IN",
+      "gender": "Female",
+      "size": "2.03 MB",
+      "zip_url": "https://github.com/AnuragAnant29/ultra/releases/download/vocalizer-voices/Lekha.zip"
+    },
+    {
+      "id": "hii_neel",
+      "name": "Neel",
+      "language": "Hindi (India)",
+      "language_code": "hi-IN",
+      "gender": "Male",
+      "size": "2.11 MB",
+      "zip_url": "https://github.com/AnuragAnant29/ultra/releases/download/vocalizer-voices/Neel.zip"
+    },
+    {
+      "id": "mai_ananya",
+      "name": "Ananya",
+      "language": "Marathi (India)",
+      "language_code": "mr-IN",
+      "gender": "Female",
+      "size": "1.07 MB",
+      "zip_url": "https://github.com/AnuragAnant29/ultra/releases/download/vocalizer-voices/Ananya.zip"
+    },
+    {
+      "id": "bei_paya",
+      "name": "Paya",
+      "language": "Bengali (India)",
+      "language_code": "bn-IN",
+      "gender": "Female",
+      "size": "1.07 MB",
+      "zip_url": "https://github.com/AnuragAnant29/ultra/releases/download/vocalizer-voices/Paya.zip"
+    },
+    {
+      "id": "eni_sangeeta",
+      "name": "Sangeeta",
+      "language": "English (India)",
+      "language_code": "en-IN",
+      "gender": "Female",
+      "size": "4.97 MB",
+      "zip_url": "https://github.com/AnuragAnant29/ultra/releases/download/vocalizer-voices/Sangeeta.zip"
+    },
+    {
+      "id": "eni_veena",
+      "name": "Veena",
+      "language": "English (India)",
+      "language_code": "en-IN",
+      "gender": "Female",
+      "size": "4.71 MB",
+      "zip_url": "https://github.com/AnuragAnant29/ultra/releases/download/vocalizer-voices/Veena.zip"
+    },
+    {
+      "id": "ene_moira",
+      "name": "Moira",
+      "language": "English (Ireland)",
+      "language_code": "en-IE",
+      "gender": "Female",
+      "size": "6.5 MB",
+      "zip_url": "https://github.com/AnuragAnant29/ultra/releases/download/vocalizer-voices/Moira.zip"
+    },
+    {
+      "id": "ens_fiona",
+      "name": "Fiona",
+      "language": "English (Scotland)",
+      "language_code": "en-GB",
+      "gender": "Female",
+      "size": "6.37 MB",
+      "zip_url": "https://github.com/AnuragAnant29/ultra/releases/download/vocalizer-voices/Fiona.zip"
+    },
+    {
+      "id": "enz_tessa",
+      "name": "Tessa",
+      "language": "English (South Africa)",
+      "language_code": "en-ZA",
+      "gender": "Female",
+      "size": "5.01 MB",
+      "zip_url": "https://github.com/AnuragAnant29/ultra/releases/download/vocalizer-voices/Tessa.zip"
+    },
+    {
+      "id": "arw_maged",
+      "name": "Maged",
+      "language": "Arabic",
+      "language_code": "ar",
+      "gender": "Male",
+      "size": "6.29 MB",
+      "zip_url": "https://github.com/AnuragAnant29/ultra/releases/download/vocalizer-voices/Maged.zip"
+    },
+    {
+      "id": "arw_tarik",
+      "name": "Tarik",
+      "language": "Arabic",
+      "language_code": "ar",
+      "gender": "Male",
+      "size": "5.85 MB",
+      "zip_url": "https://github.com/AnuragAnant29/ultra/releases/download/vocalizer-voices/Tarik.zip"
+    }
+  ]
+}
