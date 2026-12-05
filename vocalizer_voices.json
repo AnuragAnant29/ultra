@@ -125,6 +125,24 @@
       "gender": "Male",
       "size": "5.85 MB",
       "zip_url": "https://github.com/AnuragAnant29/ultra/releases/download/vocalizer-voices/Tarik.zip"
+    },
+    {
+      "id": "eng_daniel",
+      "name": "Daniel",
+      "language": "English (United Kingdom)",
+      "language_code": "en-GB",
+      "gender": "Male",
+      "size": "10.79 MB",
+      "zip_url": "https://github.com/AnuragAnant29/ultra/releases/download/vocalizer-voices/Daniel.zip"
+    },
+    {
+      "id": "kai_alpana",
+      "name": "Alpana",
+      "language": "Kannada (India)",
+      "language_code": "kn-IN",
+      "gender": "Female",
+      "size": "1.03 MB",
+      "zip_url": "https://github.com/AnuragAnant29/ultra/releases/download/vocalizer-voices/Alpana.zip"
     }
   ]
 }
